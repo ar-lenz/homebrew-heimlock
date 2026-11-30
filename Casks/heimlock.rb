@@ -1,6 +1,6 @@
 cask "heimlock" do
   version "0.17.0"
-  sha256 "5fc64a3eabdce0392fc3713d54d97196d21c1563262f9716103da588bb211958"
+  sha256 "c72b199ba783f79849b295bc71491455c1582052e6c59a53bb41702e6d631d89"
 
   url "https://github.com/ar-lenz/homebrew-heimlock/releases/download/v#{version}/Heimlock-macos-arm64.dmg"
   name "Heimlock"
